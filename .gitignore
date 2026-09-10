@@ -1,0 +1,10 @@
+# Rust build artifacts
+/target
+
+# Generated load-test reports
+mltf_report.html
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp

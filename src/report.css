@@ -1,0 +1,38 @@
+:root{
+  --bg:#0f1220; --card:#171a2e; --card2:#1d2138; --text:#e2e8f0;
+  --muted:#94a3b8; --border:#2a2f45; --accent:#4f8cff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; padding:0 16px 40px; background:var(--bg); color:var(--text);
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; line-height:1.5;
+}
+header{padding:32px 0 16px; border-bottom:1px solid var(--border); margin-bottom:24px}
+header .brand{font-size:32px; font-weight:800; letter-spacing:-.02em; color:#fff}
+header .sub{color:var(--muted); font-size:14px; margin-top:4px}
+header .meta{color:var(--muted); font-size:13px; margin-top:8px; word-break:break-all}
+.cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-bottom:28px}
+.card{
+  background:var(--card); border:1px solid var(--border); border-radius:12px;
+  padding:18px; border-left:3px solid var(--accent);
+}
+.card-label{color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.06em}
+.card-value{font-size:26px; font-weight:700; margin-top:6px; color:#fff}
+.panel{
+  background:var(--card); border:1px solid var(--border); border-radius:12px;
+  padding:20px; margin-bottom:24px;
+}
+.panel h2{margin:0 0 16px; font-size:18px; font-weight:600}
+table{width:100%; border-collapse:collapse; font-size:14px}
+th{text-align:left; color:var(--muted); font-weight:500; padding:8px 10px; border-bottom:1px solid var(--border)}
+td{padding:8px 10px; border-bottom:1px solid var(--border)}
+tr:last-child td{border-bottom:none}
+.muted{color:var(--muted)}
+.dot{display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:8px; vertical-align:middle}
+.chart{background:#0b0e1a; border-radius:8px; border:1px solid var(--border)}
+footer{color:var(--muted); font-size:12px; text-align:center; margin-top:32px; padding-top:16px; border-top:1px solid var(--border)}
+@media (prefers-color-scheme:light){
+  :root{--bg:#f8fafc;--card:#fff;--card2:#f1f5f9;--text:#0f172a;--muted:#64748b;--border:#e2e8f0}
+  .card-value{color:#0f172a}
+  .chart{background:#fff}
+}
